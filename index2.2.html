@@ -1,0 +1,691 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vivek Saptasagare | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        defer></script>
+
+    <!-- Custom CSS -->
+    <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #212529;
+        }
+
+        /* Navbar */
+
+        .navbar {
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .navbar .nav-link {
+            margin-left: 12px;
+            transition: 0.3s;
+        }
+
+        .navbar .nav-link:hover {
+            color: #0dcaf0 !important;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 75vh;
+            background: linear-gradient(135deg, #e9f2ff, #ffffff);
+            display: flex;
+            align-items: center;
+            padding: 60px 0;
+        }
+
+        .hero h1 {
+            color: #172b4d;
+        }
+
+        .hero-image {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border: 6px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        /* Sidebar */
+
+        .sidebar {
+            background-color: white;
+            border-radius: 12px;
+            padding: 22px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+        }
+
+        .sidebar h5 {
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .sidebar .nav-link {
+            color: #495057;
+            padding: 12px;
+            border-radius: 7px;
+            margin-bottom: 5px;
+            transition: 0.3s;
+        }
+
+        .sidebar .nav-link:hover {
+            background-color: #e9f2ff;
+            color: #0d6efd;
+            padding-left: 18px;
+        }
+
+        .sidebar .nav-link i {
+            margin-right: 10px;
+        }
+
+        /* Main Sections */
+
+        .content-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+            transition: 0.3s;
+            scroll-margin-top: 90px;
+        }
+
+        .content-card:hover {
+            box-shadow: 0 6px 22px rgba(0,0,0,0.09);
+        }
+
+        .section-title {
+            font-weight: bold;
+            color: #172b4d;
+            border-left: 5px solid #0d6efd;
+            padding-left: 12px;
+            margin-bottom: 20px;
+        }
+
+        /* Skills */
+
+        .skill-badge {
+            display: inline-block;
+            background-color: #e9f2ff;
+            color: #0d6efd;
+            padding: 10px 18px;
+            border-radius: 25px;
+            margin: 5px;
+            font-weight: 500;
+        }
+
+        /* Project Cards */
+
+        .project-card {
+            border: none;
+            border-radius: 10px;
+            padding: 20px;
+            height: 100%;
+            background-color: #f8f9fa;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #172b4d;
+            color: white;
+            padding: 35px 20px;
+            border-radius: 12px;
+            margin-top: 25px;
+        }
+
+        footer h5 {
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        footer a {
+            color: #dee2e6;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        footer a:hover {
+            color: #0dcaf0;
+        }
+
+        .social-img {
+            width: 25px;
+            height: 25px;
+            object-fit: contain;
+            margin-right: 10px;
+            border-radius: 4px;
+        }
+
+        .social-link {
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 991px) {
+
+            .hero {
+                text-align: center;
+            }
+
+            .hero-image {
+                margin-top: 35px;
+            }
+
+            .sidebar {
+                margin-bottom: 25px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">Vivek Saptasagare</a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                <!-- Introduction -->
+
+                <div class="col-lg-6">
+
+                    <p class="text-primary fw-bold text-uppercase">
+                        Hello, I'm
+                    </p>
+
+                    <h1 class="display-3 fw-bold">
+                        Vivek Saptasagare
+                    </h1>
+
+                    <h3 class="text-secondary mb-3">
+                        Aspiring Web Developer
+                    </h3>
+
+                    <p class="lead text-muted">
+                        I am a Computer Science and Engineering
+                        (Data Science) student at Saraswati College
+                        of Engineering. I enjoy building websites,
+                        learning new technologies and developing
+                        innovative solutions.
+                    </p>
+
+                    <a href="#projects"
+                        class="btn btn-primary btn-lg me-2 mt-2">
+                        View My Projects
+                    </a>
+
+                    <a href="#contact"
+                        class="btn btn-outline-primary btn-lg mt-2">
+                        Contact Me
+                    </a>
+
+                </div>
+
+
+                <!-- Profile Image -->
+
+                <div class="col-lg-6 text-center">
+
+                    <img src="profile.jpeg"
+                        class="hero-image rounded-circle"
+                        alt="Vivek Profile Photo">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main Content -->
+
+    <div class="container-fluid container-lg py-5">
+
+        <div class="row g-4">
+
+
+            <!-- Sidebar -->
+
+            <aside class="col-lg-3">
+
+                <div class="sidebar sticky-lg-top" style="top: 90px;">
+
+                    <h5>
+                        <i class="bi bi-list-ul text-primary"></i>
+                        Quick Navigation
+                    </h5>
+
+                    <ul class="nav flex-column">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">
+                                <i class="bi bi-person"></i>
+                                About Me
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">
+                                <i class="bi bi-code-slash"></i>
+                                Skills
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">
+                                <i class="bi bi-folder"></i>
+                                Projects
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experience">
+                                <i class="bi bi-briefcase"></i>
+                                Experience
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">
+                                <i class="bi bi-envelope"></i>
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <hr>
+
+                    <h6 class="fw-bold mb-3">Connect With Me</h6>
+
+                    <a href="https://github.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-outline-dark w-100 mb-2">
+
+                        <i class="bi bi-github"></i>
+                        GitHub
+
+                    </a>
+
+                    <a href="https://linkedin.com"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-outline-primary w-100">
+
+                        <i class="bi bi-linkedin"></i>
+                        LinkedIn
+
+                    </a>
+
+                </div>
+
+            </aside>
+
+
+            <!-- Main Content Area -->
+
+            <main class="col-lg-9">
+
+
+                <!-- About Me -->
+
+                <section id="about" class="content-card">
+
+                    <h2 class="section-title">About Me</h2>
+
+                    <p>
+                        Hello! I am a Computer Science and Engineering
+                        (Data Science) student at Saraswati College
+                        of Engineering. I have a strong interest in
+                        web development, data analytics and technology.
+                    </p>
+
+                    <p>
+                        I enjoy learning new programming languages,
+                        exploring modern technologies and creating
+                        interactive and user-friendly applications.
+                        My goal is to continuously improve my technical
+                        skills and become a professional developer.
+                    </p>
+
+                </section>
+
+
+                <!-- Skills -->
+
+                <section id="skills" class="content-card">
+
+                    <h2 class="section-title">My Skills</h2>
+
+                    <p>Here are some of the technologies I work with:</p>
+
+                    <div>
+
+                        <span class="skill-badge">HTML</span>
+                        <span class="skill-badge">CSS</span>
+                        <span class="skill-badge">Bootstrap</span>
+                        <span class="skill-badge">Python</span>
+                        <span class="skill-badge">Java</span>
+                        <span class="skill-badge">SQL</span>
+                        <span class="skill-badge">Power BI</span>
+                        <span class="skill-badge">Data Analytics</span>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Projects -->
+
+                <section id="projects" class="content-card">
+
+                    <h2 class="section-title">My Projects</h2>
+
+                    <div class="row g-3">
+
+                        <div class="col-md-6">
+
+                            <div class="project-card">
+
+                                <h5 class="fw-bold">
+                                    <i class="bi bi-cloud-arrow-up text-primary"></i>
+                                    Hybrid File Sharing System
+                                </h5>
+
+                                <p class="text-muted">
+                                    A secure file sharing platform
+                                    with controlled access and
+                                    cloud storage.
+                                </p>
+
+                                <span class="badge bg-primary">Python</span>
+                                <span class="badge bg-secondary">AWS</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="col-md-6">
+
+                            <div class="project-card">
+
+                                <h5 class="fw-bold">
+                                    <i class="bi bi-graph-up text-primary"></i>
+                                    Data Analytics
+                                </h5>
+
+                                <p class="text-muted">
+                                    Data analysis and visualization
+                                    projects using Python and
+                                    Power BI.
+                                </p>
+
+                                <span class="badge bg-primary">Python</span>
+                                <span class="badge bg-secondary">Power BI</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Experience -->
+
+                <section id="experience" class="content-card">
+
+                    <h2 class="section-title">Experience</h2>
+
+                    <div class="mb-3">
+
+                        <h5 class="fw-bold">
+                            Training and Internship
+                        </h5>
+
+                        <p class="text-muted">
+                            Learning through academic projects,
+                            technical training and practical
+                            development experiences.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Contact -->
+
+                <section id="contact" class="content-card">
+
+                    <h2 class="section-title">Contact Me</h2>
+
+                    <p>
+                        Interested in working together or discussing
+                        a project? Feel free to connect with me.
+                    </p>
+
+                    <p>
+                        <i class="bi bi-envelope text-primary"></i>
+                        Email: vivek@example.com
+                    </p>
+
+                    <a href="mailto:vivek@example.com"
+                        class="btn btn-primary">
+
+                        <i class="bi bi-send"></i>
+                        Send Me an Email
+
+                    </a>
+
+                </section>
+
+
+            </main>
+
+        </div>
+
+
+        <!-- Footer -->
+
+        <footer>
+
+            <div class="row g-4">
+
+                <!-- About -->
+
+                <div class="col-md-4">
+
+                    <h5>VIVEK</h5>
+
+                    <p class="text-light">
+                        Aspiring Web Developer | Data Science Student.
+                        Learning, Building and Growing.
+                    </p>
+
+                </div>
+
+
+                <!-- Social Media -->
+
+                <div class="col-md-4">
+
+                    <h5>Social Media</h5>
+
+                    <div>
+
+                        <a href="https://github.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-link">
+
+                            <img src="github.png"
+                                class="social-img"
+                                alt="GitHub">
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                    <div>
+
+                        <a href="https://linkedin.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="social-link">
+
+                            <img src="linkedin.webp"
+                                class="social-img"
+                                alt="LinkedIn">
+
+                            LinkedIn
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact -->
+
+                <div class="col-md-4">
+
+                    <h5>Contact</h5>
+
+                    <p>
+                        <i class="bi bi-envelope"></i>
+                        vivek@example.com
+                    </p>
+
+                    <p>
+                        <i class="bi bi-geo-alt"></i>
+                        Navi Mumbai, India
+                    </p>
+
+                </div>
+
+            </div>
+
+            <hr class="border-light">
+
+            <div class="text-center">
+
+                <p class="mb-0">
+                    &copy; 2026 Vivek Saptasagare.
+                    All Rights Reserved.
+                </p>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
